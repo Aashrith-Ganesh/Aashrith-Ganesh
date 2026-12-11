@@ -1,10 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="Living Scene: Bengaluru 27°C PARTLY CLOUDY, 13 contributions this year">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="Living Scene: Bengaluru 25°C OVERCAST, 13 contributions this year">
   <defs>
     <linearGradient id="sky-grad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#10375c"/>
-<stop offset="45%" stop-color="#1d6396"/>
-<stop offset="80%" stop-color="#3795bd"/>
-<stop offset="100%" stop-color="#78c1db"/>
+      <stop offset="0%" stop-color="#1b2838"/>
+<stop offset="50%" stop-color="#2c3e50"/>
+<stop offset="100%" stop-color="#4b6584"/>
     </linearGradient>
     <clipPath id="card-clip">
       <rect width="880" height="420" rx="16"/>
@@ -64,9 +63,9 @@
     <!-- Sun / Moon -->
     
         <g>
-          <circle cx="660" cy="95" r="65" fill="#ffd43b" opacity="0.12"/>
-          <circle cx="660" cy="95" r="42" fill="#ffd43b" opacity="0.22"/>
-          <circle cx="660" cy="95" r="22" fill="#fff3bf"/>
+          <circle cx="660" cy="95" r="65" fill="#a4b0be" opacity="0.12"/>
+          <circle cx="660" cy="95" r="42" fill="#a4b0be" opacity="0.22"/>
+          <circle cx="660" cy="95" r="22" fill="#e4ebf2"/>
         </g>
 
     <!-- Drifting Clouds -->
@@ -373,7 +372,7 @@
     <g transform="translate(24, 22)">
       <rect width="365" height="28" rx="14" fill="rgba(0,0,0,0.45)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
       <circle cx="15" cy="14" r="4.5" fill="#10b981" class="glow"/>
-      <text x="28" y="18" class="hud-text">BENGALURU, IN · 27°C · PARTLY CLOUDY · 5:10 PM</text>
+      <text x="28" y="18" class="hud-text">BENGALURU, IN · 25°C · OVERCAST · 10:21 AM</text>
     </g>
 
     <!-- Top Right Live Status Pill -->
