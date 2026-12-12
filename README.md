@@ -2,7 +2,7 @@
 
 # 🌿 Aashrith Ganesh
 
-*High-School Technologist · Software Builder · Student at The Amaatra Academy, Bengaluru*
+*High-School Technologist · Software Builder · Student at Allen Marthahalli, Bengaluru*
 
 <br/>
 
