@@ -21,14 +21,14 @@
 
 ### ✦ About Me
 
-I am a student developer based in **Bengaluru, Karnataka (India)**, balancing academic coursework at **The Amaatra Academy** (Class 11/12) with building software tools and intelligent agents. 
+I am a student developer based in **Bengaluru, Karnataka (India)**, balancing academic coursework at **Allen Marthahalli** (Class 11/12) with building software tools and intelligent agents. 
 
 My work centers on **autonomous workflows, developer productivity, student opportunity intelligence, and local-first software architecture**. I believe in writing software that operates transparently, respects user privacy, and runs without reliance on proprietary metered cloud APIs.
 
 ```text
 Location:       Bengaluru, Karnataka, India (N 12.9716°, E 77.5946°)
 Timezone:       Indian Standard Time (IST, UTC+5:30)
-Education:      The Amaatra Academy (Senior Secondary)
+Education:      Allen Marthahalli (Senior Secondary)
 Primary Focus:  Agentic AI, Systems Engineering, Clean Full-Stack Software
 Current Goal:   Architecting transparent, student-first opportunity intelligence
 ```
